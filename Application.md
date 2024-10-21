@@ -29,5 +29,11 @@ You can access the homepage following the link :
 
 # Posts
 
+Posts can contain both text, images and locations. 
+
+The creation is managed in the module blog.py :  [https://github.com/AlainKa/srb/blob/main/blog.py](https://github.com/AlainKa/srb/blob/main/blog.py)
+The corresponding view is in create.html : [https://github.com/AlainKa/srb/blob/main/templates/blog/create.html](https://github.com/AlainKa/srb/blob/main/templates/blog/create.html)
+
+
 # Interactive map
 
