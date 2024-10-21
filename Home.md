@@ -4,7 +4,7 @@ The app is a blog intended to be used to describe experiences people had in eati
 
 To make things interesting, the blog will feature a map. This map will allow people to browse posts by hovering over locations instead of going by dates as usual for a blog. 
 
-# Architecture
+# 
 
 * Application
 * Data
