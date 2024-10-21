@@ -1,4 +1,4 @@
-Strasbourg Resto Bistro is a learning projects. I plan to use it to learn web development using python and deployment using azure web apps.
+Strasbourg Resto Bistro is a learning project. I plan to use it to learn web development using python and deployment using azure web apps.
 
 The app is a blog intended to be used to describe experiences people had in eating places. Since it is a learning project first and foremost, it is not intended to manage a huge amount of posts per places but instead a few hopefully written by friends and family members. 
 
