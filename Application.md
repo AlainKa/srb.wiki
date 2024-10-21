@@ -31,10 +31,20 @@ You can access the homepage following the link :
 
 Posts can contain both text, images and locations. 
 
-The creation is managed in the module blog.py :  [https://github.com/AlainKa/srb/blob/main/blog.py](https://github.com/AlainKa/srb/blob/main/blog.py)<br />
-The corresponding view is in create.html : [https://github.com/AlainKa/srb/blob/main/templates/blog/create.html](https://github.com/AlainKa/srb/blob/main/templates/blog/create.html) <br />
+The posts are managed in the module blog.py :  [https://github.com/AlainKa/srb/blob/main/blog.py](https://github.com/AlainKa/srb/blob/main/blog.py)<br />
+The view to display the posts is in index.html : [https://github.com/AlainKa/srb/blob/main/templates/blog/index.html](https://github.com/AlainKa/srb/blob/main/templates/blog/index.html)
+The view for creation is in create.html : [https://github.com/AlainKa/srb/blob/main/templates/blog/create.html](https://github.com/AlainKa/srb/blob/main/templates/blog/create.html) <br />
 
+## Post creation
 
+In blog.py see specifically the function for posts creation : [create](https://github.com/AlainKa/srb/blob/234a6a624b2db1abfa9a31180f3dc39a30dfb72b/blog.py#L71). <br \>
+
+It uses flask request to get informations from the form contained in the view. 
+See documentation for request [https://tedboy.github.io/flask/generated/generated/flask.Request.html](https://tedboy.github.io/flask/generated/generated/flask.Request.html).
+
+Within the request, the form part contains the title and body of the post. The files part of the request contains an image for the post.
+
+The image is stored in the static folder of the app. It's name is stored in database alongside other post information for later retrieval.
 
 # Interactive map
 
