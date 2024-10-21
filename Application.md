@@ -37,7 +37,7 @@ The view for creation is in create.html : [https://github.com/AlainKa/srb/blob/m
 
 ## Post creation
 
-In blog.py see specifically the function for posts creation : [create](https://github.com/AlainKa/srb/blob/234a6a624b2db1abfa9a31180f3dc39a30dfb72b/blog.py#L71). <br \>
+In blog.py see specifically the function for posts creation : [create](https://github.com/AlainKa/srb/blob/234a6a624b2db1abfa9a31180f3dc39a30dfb72b/blog.py#L71). 
 
 It uses flask request to get informations from the form contained in the view. 
 See documentation for request [https://tedboy.github.io/flask/generated/generated/flask.Request.html](https://tedboy.github.io/flask/generated/generated/flask.Request.html).
