@@ -25,3 +25,9 @@ You can access the homepage following the link :
 
 ![image](https://github.com/user-attachments/assets/0f6851e0-0617-4ec4-859c-220d04945df2)
 
+# Authentication
+
+# Posts
+
+# Interactive map
+
