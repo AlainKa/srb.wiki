@@ -46,5 +46,17 @@ Within the request, the form part contains the title and body of the post. The f
 
 The image is stored in the static folder of the app. It's name is stored in database alongside other post information for later retrieval.
 
+WIP : When the user uploads an images, even before sending the form, there should be some kind of feedback to tell that the images has been successfully uploaded. Ideally, the image should be displayed in the post editor.
+
+## Post display
+
+The posts are displayed in the homepage of the website. 
+
+The backend is written in the get_post function in [blog.py](https://github.com/AlainKa/srb/blob/234a6a624b2db1abfa9a31180f3dc39a30dfb72b/blog.py#L35). <br \>
+The function receives posts identifiers and fetches them from the database. 
+
+WIP : It should use the filename value to retrieve the static image and add it to the post displayed.
+
+
 # Interactive map
 
