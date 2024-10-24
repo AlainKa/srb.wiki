@@ -52,7 +52,7 @@ WIP : When the user uploads an images, even before sending the form, there shoul
 
 The posts are displayed in the homepage of the website. 
 
-The backend is written in the get_post function in [blog.py](https://github.com/AlainKa/srb/blob/234a6a624b2db1abfa9a31180f3dc39a30dfb72b/blog.py#L35). <br \>
+The backend is written in the get_post function in [blog.py](https://github.com/AlainKa/srb/blob/234a6a624b2db1abfa9a31180f3dc39a30dfb72b/blog.py#L35). <br />
 The function receives posts identifiers and fetches them from the database. 
 
 WIP : It should use the filename value to retrieve the static image and add it to the post displayed.
