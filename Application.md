@@ -48,6 +48,20 @@ The image is stored in the static folder of the app. It's name is stored in data
 
 WIP : When the user uploads an images, even before sending the form, there should be some kind of feedback to tell that the images has been successfully uploaded. Ideally, the image should be displayed in the post editor.
 
+### Image upload
+
+The flask documentation for image uploads seems to recommend the use of extensions, see [docs](https://flask.palletsprojects.com/en/2.3.x/patterns/fileuploads/). The use of extensions is motivated by the fact that the pattern for file uploads is often the same in every websites. 
+
+Flask WTF is such an extension that provides an integration of WTF forms for flask. Those forms are compatibles with multiple frameworks such as django and provide data validation, protections... It is more than enough for our needs so far. 
+
+Flask WTF [documentation](https://flask-wtf.readthedocs.io/en/1.2.x/).
+
+Examples from the internet : 
+
+[geeksforgeeks](https://www.geeksforgeeks.org/flask-wtf-explained-how-to-use-it/)
+
+To use wtf forms when writing the html file, instead of using html input elements, fields are created using flask templating. This has the upside of making the form easier to write on both ends.
+
 ## Post display
 
 The posts are displayed in the homepage of the website. 
